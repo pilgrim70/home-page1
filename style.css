@@ -1085,6 +1085,19 @@ section {
   color: var(--color-primary-light);
 }
 
+.worship-subsection {
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid var(--color-border);
+}
+
+.worship-time-multi {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+}
+
 /* Sermons Section (예배와 설교) */
 .sermons {
   background-color: var(--color-bg-base);
